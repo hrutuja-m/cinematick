@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+neo4j==5.27.0
+pydantic==2.10.5
+email-validator==2.2.0
+python-multipart==0.0.20
+python-dotenv==1.0.1
+streamlit==1.41.1
+requests==2.32.3
+qrcode[pil]==8.0
+Pillow==11.1.0
+pytest==8.3.4
